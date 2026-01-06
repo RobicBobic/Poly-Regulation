@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import './App.css';
-import { TrendingUp, Shield, Zap, Database, DollarSign, Smartphone, Lock, Activity, Clock, ChevronDown, ChevronRight, X, Landmark, Bitcoin, Trophy, BarChart3, Film, Microscope, Users, Award, CheckCircle, Globe, LineChart, Wallet, FileText, HeadphonesIcon, ArrowRight, Star } from 'lucide-react';
+import { TrendingUp, Shield, Zap, Database, Smartphone, Lock, Activity, ChevronDown, ChevronRight, X, Landmark, Bitcoin, Trophy, BarChart3, Film, Microscope, Users, CheckCircle, Globe, LineChart, Wallet, HeadphonesIcon, ArrowRight, Star } from 'lucide-react';
 
 function App() {
   const [openFaq, setOpenFaq] = useState(null);
